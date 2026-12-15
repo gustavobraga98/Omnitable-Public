@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — OmniTable</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f5ee;
+      --fg: #1f1d1a;
+      --muted: #5c564e;
+      --border: #dcd3c4;
+      --accent: #7a4b2a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141312;
+        --fg: #ece7df;
+        --muted: #a69f94;
+        --border: #2c2925;
+        --accent: #d49b6a;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+      margin: 0;
+      padding: 2rem 1rem;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.25rem;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+    }
+    a {
+      color: var(--accent);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for OmniTable</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 15, 2026<br />
+      <strong>App:</strong> OmniTable (<code>com.gustavobraga.omnitable</code>)<br />
+      <strong>Developer:</strong> Gustavo Braga<br />
+      <strong>Contact:</strong> <a href="mailto:support.omnitable@gmail.com">support.omnitable@gmail.com</a>
+    </p>
+
+    <h2>1. Overview</h2>
+    <p>
+      OmniTable is an offline-first tabletop RPG compendium and session companion. Your privacy is central to how OmniTable is built:
+      <strong>we do not require user accounts, we do not operate backend servers to store your personal data, and we do not use third-party analytics, crash-reporting, or advertising SDKs.</strong>
+    </p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>
+      All content you create or import in OmniTable—including characters, spellbooks, campaign notes, initiative encounters, custom JSON/ZIP content packs, artwork paths, and app preferences—is stored <strong>locally on your device</strong> (using local SQLite storage and local preference files).
+    </p>
+    <p>
+      We do not have access to your local data, and it is never uploaded to OmniTable servers.
+    </p>
+
+    <h2>3. In-App Purchases (RevenueCat &amp; App Stores)</h2>
+    <p>
+      OmniTable offers a one-time, non-consumable purchase (<strong>OmniTable Pro</strong>) processed through <strong>Google Play Billing</strong> (Android) or <strong>Apple App Store</strong> (iOS), with entitlement management powered by <strong>RevenueCat</strong> (<code>purchases_flutter</code>).
+    </p>
+    <ul>
+      <li>Payment details (such as credit card or billing information) are handled exclusively by Google Play or Apple; OmniTable never sees or stores your payment details.</li>
+      <li>RevenueCat processes purchase receipts, product identifiers (<code>omnitable_pro_lifetime</code>), and an anonymous, app-generated identifier solely to validate your purchase, unlock OmniTable Pro, and enable <strong>Restore Purchases</strong> across devices.</li>
+    </ul>
+    <p>
+      For more information, see:
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>,
+      <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a>, and
+      <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a>.
+    </p>
+
+    <h2>4. Network &amp; Local Wi-Fi / LAN Room Sync</h2>
+    <p>OmniTable is designed to work offline, and network access is used only for the following user-initiated features:</p>
+    <ul>
+      <li>
+        <strong>Local Wi-Fi / LAN Room Sync:</strong> If you host or join a tabletop room over local Wi-Fi or a mobile hotspot, OmniTable uses local network permissions to discover nearby rooms and sync custom packs and party character sheets directly between devices on the same local network. No room data passes through OmniTable servers.
+      </li>
+      <li>
+        <strong>Custom Content URLs &amp; Artwork URLs:</strong> If you choose to import a custom JSON/ZIP content pack from a remote URL, load custom artwork from a URL, or configure a custom sync endpoint, the app makes an HTTP/HTTPS request directly to the URL you specify. You are responsible for the third-party URLs you choose to connect to.
+      </li>
+    </ul>
+
+    <h2>5. File &amp; Folder Access</h2>
+    <p>
+      When you use <strong>Import Pack</strong>, <strong>Artwork Folder</strong>, <strong>Local Folder Sync</strong>, <strong>Backup/Restore</strong>, or <strong>PDF Export</strong>, OmniTable accesses only the specific files or directories you explicitly select through your device's system file picker.
+    </p>
+
+    <h2>6. Data Sharing &amp; Selling</h2>
+    <p>
+      We <strong>do not sell, rent, or trade</strong> your personal data to third parties. Data is shared only with platform store providers (Google Play / Apple) and RevenueCat as strictly necessary to process and verify in-app purchases.
+    </p>
+
+    <h2>7. Data Retention &amp; Deletion</h2>
+    <p>
+      Because your game data is stored locally on your device, you can delete it at any time by clearing the app's storage or uninstalling OmniTable. If you used <strong>Local Folder Sync</strong>, you can also delete <code>omnitable_sync_state.json</code> from your chosen folder.
+    </p>
+
+    <h2>8. Children's Privacy</h2>
+    <p>
+      OmniTable does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).
+    </p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any changes will be posted at this URL with an updated effective date.
+    </p>
+
+    <h2>10. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy or OmniTable, please contact us at:
+      <a href="mailto:support.omnitable@gmail.com">support.omnitable@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
