@@ -4,124 +4,92 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Why I Built OmniTable — OmniTable</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f8f5ee;
-      --fg: #1f1d1a;
-      --muted: #5c564e;
-      --border: #dcd3c4;
-      --accent: #7a4b2a;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #141312;
-        --fg: #ece7df;
-        --muted: #a69f94;
-        --border: #2c2925;
-        --accent: #d49b6a;
-      }
-    }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-      line-height: 1.65;
-      margin: 0;
-      padding: 2rem 1rem;
-    }
-    main {
-      max-width: 680px;
-      margin: 0 auto;
-    }
-    .back {
-      margin-bottom: 1.5rem;
-      font-size: 0.95rem;
-    }
-    .back a {
-      text-decoration: none;
-    }
-    .back a:hover {
-      text-decoration: underline;
-    }
-    h1 {
-      font-size: 2rem;
-      margin-bottom: 1rem;
-    }
-    h2 {
-      font-size: 1.25rem;
-      margin-top: 2rem;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.35rem;
-    }
-    hr {
-      border: 0;
-      border-top: 1px solid var(--border);
-      margin: 2rem 0;
-    }
-    a {
-      color: var(--accent);
-    }
-  </style>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <main>
-    <p class="back"><a href="./index.html">&larr; Back to OmniTable</a></p>
+  <div class="container">
+    <header class="site-header">
+      <a class="brand" href="./index.html">
+        <img src="./icon.svg" alt="" width="28" height="28" />
+        <span>OmniTable</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./index.html">Home</a>
+        <a href="./philosophy.html" aria-current="page">Philosophy</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+      </nav>
+    </header>
 
-    <h1>Why I Built OmniTable</h1>
+    <main class="prose">
+      <a class="back-link" href="./index.html">&larr; Back to Home</a>
 
-    <p>Most RPG apps want more of your time. I built OmniTable to take less of it.</p>
+      <h1>Why I Built OmniTable</h1>
 
-    <p>
-      I love tabletop RPGs for what happens <em>between</em> people. The quiet tension before a crucial roll, the terrible plans whispered across a dining table, the improvised moments no software could ever script. Lately, though, it feels like our digital tools have drifted further and further away from that table. They're heavier, noisier, always online, and increasingly built around keeping you subscribed rather than helping you play.
-    </p>
+      <p>Most RPG apps want more of your time. I built OmniTable to take less of it.</p>
 
-    <p>
-      OmniTable is my attempt to build the opposite: a quiet, fast, offline-first companion made for people sitting together in the here and now.
-    </p>
+      <p>
+        I love tabletop RPGs for what happens <em>between</em> people. The quiet tension before a crucial roll, the terrible plans whispered across a dining table, the improvised moments no software could ever script. Lately, though, it feels like our digital tools have drifted further and further away from that table. They're heavier, noisier, always online, and increasingly built around keeping you subscribed rather than helping you play.
+      </p>
 
-    <h2>Made for the real table, not another VTT</h2>
-    <p>There are already great Virtual Tabletops out there for online play. OmniTable isn't trying to be one of them.</p>
-    <p>
-      When you're gathered around a real table, the last thing you need is a cluttered interface full of animations, pop-ups, and endless menus competing for your attention. Every second spent fighting an app is a second pulled out of the story.
-    </p>
-    <p>
-      My goal with OmniTable is simple: <strong>get out of the way</strong>. Open the app, look up a spell or monster in under a second, track initiative, roll a quick check, and put your phone back down.
-    </p>
+      <p>
+        OmniTable is my attempt to build the opposite: a quiet, fast, offline-first companion made for people sitting together in the here and now.
+      </p>
 
-    <h2>Offline-first, and yours to keep</h2>
-    <p>
-      A game night shouldn't stall because someone's living room has bad signal. And players shouldn't feel forced to keep re-buying books, rules, and services across thirty different locked-down platforms.
-    </p>
-    <p>
-      OmniTable is offline-first by design. Your searches, characters, campaign notes, and custom packs live directly on your device. No account wall, no loading spinners, no server outage in the middle of combat.
-    </p>
-    <p>
-      Out of the box, it ships with the open Creative Commons SRD 5.1 (2014) and SRD 5.2 (2024) rulesets. Beyond that, it's built around portable formats: you can import your own JSON content packs and homebrew, and export backups of your data whenever you want. Your table's material should belong to you, not to someone else's walled garden.
-    </p>
+      <h2>Made for the real table, not another VTT</h2>
+      <p>There are already great Virtual Tabletops out there for online play. OmniTable isn't trying to be one of them.</p>
+      <p>
+        When you're gathered around a real table, the last thing you need is a cluttered interface full of animations, pop-ups, and endless menus competing for your attention. Every second spent fighting an app is a second pulled out of the story.
+      </p>
+      <p>
+        My goal with OmniTable is simple: <strong>get out of the way</strong>. Open the app, look up a spell or monster in under a second, track initiative, roll a quick check, and put your phone back down.
+      </p>
 
-    <h2>One developer, zero subscriptions, built together</h2>
-    <p>
-      OmniTable isn't backed by investors or a big studio. It's built by me, a solo developer trying to make a genuinely useful tool and build an honest living doing it.
-    </p>
-    <p>
-      I'm tired of software that tries to squeeze its users with recurring subscriptions, feature drip-feeding, and dark patterns. So OmniTable follows a simpler, fairer deal: you can run real sessions for free, and if you want the full toolkit (and want to support ongoing development), there is a single one-time unlock. Pay once, keep the offline tool. No monthly rent on your own hobby.
-    </p>
-    <p>
-      Staying small also means staying close to the community. When you send an email, report a bug, or suggest something that would make your weekend session smoother, you're talking straight to the person writing the code. I don't want to build OmniTable in isolation. I want to shape it alongside the GMs and players actually bringing it to their tables.
-    </p>
+      <h2>Offline-first, and yours to keep</h2>
+      <p>
+        A game night shouldn't stall because someone's living room has bad signal. And players shouldn't feel forced to keep re-buying books, rules, and services across thirty different locked-down platforms.
+      </p>
+      <p>
+        OmniTable is offline-first by design. Your searches, characters, campaign notes, and custom packs live directly on your device. No account wall, no loading spinners, no server outage in the middle of combat.
+      </p>
+      <p>
+        Out of the box, it ships with the open Creative Commons SRD 5.1 (2014) and SRD 5.2 (2024) rulesets. Beyond that, it's built around portable formats: you can import your own JSON content packs and homebrew, and export backups of your data whenever you want. Your table's material should belong to you, not to someone else's walled garden.
+      </p>
 
-    <hr />
+      <h2>One developer, zero subscriptions, built together</h2>
+      <p>
+        OmniTable isn't backed by investors or a big studio. It's built by me, a solo developer trying to make a genuinely useful tool and build an honest living doing it.
+      </p>
+      <p>
+        I'm tired of software that tries to squeeze its users with recurring subscriptions, feature drip-feeding, and dark patterns. So OmniTable follows a simpler, fairer deal: you can run real sessions for free, and if you want the full toolkit (and want to support ongoing development), there is a single one-time unlock. Pay once, keep the offline tool. No monthly rent on your own hobby.
+      </p>
+      <p>
+        Staying small also means staying close to the community. When you send an email, report a bug, or suggest something that would make your weekend session smoother, you're talking straight to the person writing the code. I don't want to build OmniTable in isolation. I want to shape it alongside the GMs and players actually bringing it to their tables.
+      </p>
 
-    <p>
-      If that sounds like the kind of tool you've been wishing existed, I'd love to have you along, whether you're joining the early beta, sharing feedback, or just rolling dice with friends this weekend.
-    </p>
+      <hr class="folio-rule" />
 
-    <p>
-      See you at the table,<br />
-      <strong>Gustavo Braga</strong><br />
-      <a href="mailto:support.omnitable@gmail.com">support.omnitable@gmail.com</a>
-    </p>
-  </main>
+      <p>
+        If that sounds like the kind of tool you've been wishing existed, I'd love to have you along, whether you're joining the early beta, sharing feedback, or just rolling dice with friends this weekend.
+      </p>
+
+      <p>
+        See you at the table,<br />
+        <strong>Gustavo Braga</strong><br />
+        <a href="mailto:support.omnitable@gmail.com">support.omnitable@gmail.com</a>
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <span>OmniTable by Gustavo Braga</span>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms</a>
+        <a href="mailto:support.omnitable@gmail.com">support.omnitable@gmail.com</a>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>

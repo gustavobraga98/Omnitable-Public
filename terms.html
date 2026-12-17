@@ -4,138 +4,114 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Terms of Service — OmniTable</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f8f5ee;
-      --fg: #1f1d1a;
-      --muted: #5c564e;
-      --border: #dcd3c4;
-      --accent: #7a4b2a;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #141312;
-        --fg: #ece7df;
-        --muted: #a69f94;
-        --border: #2c2925;
-        --accent: #d49b6a;
-      }
-    }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-      line-height: 1.65;
-      margin: 0;
-      padding: 2rem 1rem;
-    }
-    main {
-      max-width: 760px;
-      margin: 0 auto;
-    }
-    h1 {
-      font-size: 2rem;
-      margin-bottom: 0.25rem;
-    }
-    h2 {
-      font-size: 1.25rem;
-      margin-top: 2rem;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.35rem;
-    }
-    .meta {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 2rem;
-    }
-    a {
-      color: var(--accent);
-    }
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.9em;
-    }
-  </style>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <main>
-    <h1>Terms of Service for OmniTable</h1>
-    <p class="meta">
-      <strong>Effective Date:</strong> December 15, 2026<br />
-      <strong>App:</strong> OmniTable (<code>com.gustavobraga.omnitable</code>)<br />
-      <strong>Developer:</strong> Gustavo Braga<br />
-      <strong>Contact:</strong> <a href="mailto:support.omnitable@gmail.com">support.omnitable@gmail.com</a>
-    </p>
+  <div class="container">
+    <header class="site-header">
+      <a class="brand" href="./index.html">
+        <img src="./icon.svg" alt="" width="28" height="28" />
+        <span>OmniTable</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./index.html">Home</a>
+        <a href="./philosophy.html">Philosophy</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html" aria-current="page">Terms</a>
+      </nav>
+    </header>
 
-    <h2>1. Acceptance of Terms</h2>
-    <p>
-      By downloading or using OmniTable, you agree to these Terms of Service. If you do not agree, do not use the app.
-    </p>
+    <main class="prose">
+      <a class="back-link" href="./index.html">&larr; Back to Home</a>
 
-    <h2>2. Description of the App</h2>
-    <p>
-      OmniTable is an offline-first tabletop RPG compendium, character sheet manager, dice roller, and Game Master companion.
-    </p>
-    <ul>
-      <li>
-        <strong>Bundled Content:</strong> OmniTable includes System Reference Document (SRD 5.1 and SRD 5.2) material licensed under
-        <strong>Creative Commons Attribution 4.0 International (CC-BY-4.0)</strong> by Wizards of the Coast.
-      </li>
-      <li>
-        <strong>No Affiliation:</strong> OmniTable is an independent companion application and is not affiliated with, endorsed by, or sponsored by Wizards of the Coast or any other tabletop RPG publisher.
-      </li>
-    </ul>
+      <h1>Terms of Service for OmniTable</h1>
+      <p class="meta">
+        <strong>Effective Date:</strong> December 15, 2026<br />
+        <strong>App:</strong> OmniTable (<code>com.gustavobraga.omnitable</code>)<br />
+        <strong>Developer:</strong> Gustavo Braga<br />
+        <strong>Contact:</strong> <a href="mailto:support.omnitable@gmail.com">support.omnitable@gmail.com</a>
+      </p>
 
-    <h2>3. User-Imported Content &amp; External URLs</h2>
-    <p>
-      OmniTable allows you to import your own JSON/ZIP content packs, artwork folders, and external URLs for personal tabletop use.
-    </p>
-    <ul>
-      <li>
-        You are solely responsible for the content you import, store, or share over local Wi-Fi/LAN room sync, including ensuring you have the legal right or license to use any third-party or copyrighted material.
-      </li>
-      <li>
-        When you connect to third-party URLs or use local folder sync, you do so at your own discretion and risk.
-      </li>
-    </ul>
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        By downloading or using OmniTable, you agree to these Terms of Service. If you do not agree, do not use the app.
+      </p>
 
-    <h2>4. In-App Purchases (OmniTable Pro)</h2>
-    <p>
-      OmniTable offers a one-time, non-consumable purchase (<strong>OmniTable Pro</strong>, product ID <code>omnitable_pro_lifetime</code>) processed via Google Play Billing or Apple App Store and validated via RevenueCat.
-    </p>
-    <ul>
-      <li>
-        <strong>Scope:</strong> OmniTable Pro unlocks all local and offline Pro features in the app without a recurring subscription. Optional cloud sync or hosted multiplayer services, if introduced in the future, may be offered separately.
-      </li>
-      <li>
-        <strong>Billing &amp; Refunds:</strong> All payments and refund requests are handled directly by Google Play or Apple in accordance with their respective store policies.
-      </li>
-      <li>
-        <strong>Restore Purchases:</strong> You may restore your Pro entitlement on compatible devices signed into the same store account using <strong>Restore Purchases</strong>.
-      </li>
-    </ul>
+      <h2>2. Description of the App</h2>
+      <p>
+        OmniTable is an offline-first tabletop RPG compendium, character sheet manager, dice roller, and Game Master companion.
+      </p>
+      <ul>
+        <li>
+          <strong>Bundled Content:</strong> OmniTable includes System Reference Document (SRD 5.1 and SRD 5.2) material licensed under
+          <strong>Creative Commons Attribution 4.0 International (CC-BY-4.0)</strong> by Wizards of the Coast.
+        </li>
+        <li>
+          <strong>No Affiliation:</strong> OmniTable is an independent companion application and is not affiliated with, endorsed by, or sponsored by Wizards of the Coast or any other tabletop RPG publisher.
+        </li>
+      </ul>
 
-    <h2>5. Acceptable Use</h2>
-    <p>
-      You agree not to reverse-engineer, tamper with, or attempt to bypass in-app purchase verification, or use the app in any manner that violates applicable laws.
-    </p>
+      <h2>3. User-Imported Content &amp; External URLs</h2>
+      <p>
+        OmniTable allows you to import your own JSON/ZIP content packs, artwork folders, and external URLs for personal tabletop use.
+      </p>
+      <ul>
+        <li>
+          You are solely responsible for the content you import, store, or share over local Wi-Fi/LAN room sync, including ensuring you have the legal right or license to use any third-party or copyrighted material.
+        </li>
+        <li>
+          When you connect to third-party URLs or use local folder sync, you do so at your own discretion and risk.
+        </li>
+      </ul>
 
-    <h2>6. Disclaimer of Warranties &amp; Limitation of Liability</h2>
-    <p>
-      OmniTable is provided <strong>"as is"</strong> and <strong>"as available"</strong>, without warranties of any kind. Because all game data, characters, and packs are stored locally on your device, <strong>you are responsible for backing up your data</strong> (e.g., via the app's Backup/Export features). To the maximum extent permitted by law, the developer is not liable for any loss of local data or indirect damages arising from use of the app.
-    </p>
+      <h2>4. In-App Purchases (OmniTable Pro)</h2>
+      <p>
+        OmniTable offers a one-time, non-consumable purchase (<strong>OmniTable Pro</strong>, product ID <code>omnitable_pro_lifetime</code>) processed via Google Play Billing or Apple App Store and validated via RevenueCat.
+      </p>
+      <ul>
+        <li>
+          <strong>Scope:</strong> OmniTable Pro unlocks all local and offline Pro features in the app without a recurring subscription. Optional cloud sync or hosted multiplayer services, if introduced in the future, may be offered separately.
+        </li>
+        <li>
+          <strong>Billing &amp; Refunds:</strong> All payments and refund requests are handled directly by Google Play or Apple in accordance with their respective store policies.
+        </li>
+        <li>
+          <strong>Restore Purchases:</strong> You may restore your Pro entitlement on compatible devices signed into the same store account using <strong>Restore Purchases</strong>.
+        </li>
+      </ul>
 
-    <h2>7. Changes to These Terms</h2>
-    <p>
-      We may update these Terms of Service from time to time. Continued use of OmniTable after changes are posted constitutes acceptance of the updated terms.
-    </p>
+      <h2>5. Acceptable Use</h2>
+      <p>
+        You agree not to reverse-engineer, tamper with, or attempt to bypass in-app purchase verification, or use the app in any manner that violates applicable laws.
+      </p>
 
-    <h2>8. Contact Us</h2>
-    <p>
-      For support or questions about these Terms of Service, contact:
-      <a href="mailto:support.omnitable@gmail.com">support.omnitable@gmail.com</a>
-    </p>
-  </main>
+      <h2>6. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+      <p>
+        OmniTable is provided <strong>"as is"</strong> and <strong>"as available"</strong>, without warranties of any kind. Because all game data, characters, and packs are stored locally on your device, <strong>you are responsible for backing up your data</strong> (e.g., via the app's Backup/Export features). To the maximum extent permitted by law, the developer is not liable for any loss of local data or indirect damages arising from use of the app.
+      </p>
+
+      <h2>7. Changes to These Terms</h2>
+      <p>
+        We may update these Terms of Service from time to time. Continued use of OmniTable after changes are posted constitutes acceptance of the updated terms.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        For support or questions about these Terms of Service, contact:
+        <a href="mailto:support.omnitable@gmail.com">support.omnitable@gmail.com</a>
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <span>OmniTable by Gustavo Braga</span>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./philosophy.html">Philosophy</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="mailto:support.omnitable@gmail.com">support.omnitable@gmail.com</a>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>
